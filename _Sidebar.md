@@ -4,7 +4,7 @@
 ### [[Home]]
 
 ## Modules
-* [urbit.news](https://github.com/0x47d/urbit.news/wiki)
+* __[urbit.news](https://github.com/0x47d/urbit.news/wiki)__
 * [`.editorconfig`](https://github.com/DeSantisInc/DeOS/wiki/Δ:.editorconfig)
 * [`.gitignore`](https://github.com/DeSantisInc/DeOS/wiki/Δ:.gitignore)
 * [`.nvmrc`](https://github.com/DeSantisInc/DeOS/wiki/Δ:.nvmrc)
