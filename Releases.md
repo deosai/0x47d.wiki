@@ -19,3 +19,11 @@
 ## [`0x47d` : `v0.5-beta` : Release](#)
 
 ## [`0x47d` : `v0.6-beta` : Release](#)
+
+## [`0x47d` : `v0.7-beta` : Release](#)
+
+## [`0x47d` : `v0.8-beta` : Release](#)
+
+## [`0x47d` : `v0.9-beta` : Release](#)
+
+## [`0x47d` : `v1.0` : Release](#)
