@@ -1,9 +1,11 @@
 [[[https://raw.githubusercontent.com/0x47d/0x47d/v0.1-alpha.1/wiki/img/00008A.png|alt="0x47d"|height=210px|width=210px]]](https://47d.co)
 
 # Knowledge Base
+
 ### [Home](https://github.com/0x47d/0x47d/wiki)
 
 ## Modules
+
 * __[47d.co](https://github.com/0x47d/47d.co/wiki)__
 * __[47d.me](https://github.com/0x47d/47d.me/wiki)__
 * __[bitcoin.sh](https://github.com/0x47d/bitcoin.sh/wiki)__
